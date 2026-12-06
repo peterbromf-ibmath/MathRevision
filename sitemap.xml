@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Every indexable page on mathrevision.co.uk. Each <lastmod> is the date the
+  page's file last changed in git (the commit date of its latest commit).
+  Left out on purpose: /gcse (holding page, noindex until the GCSE site
+  launches) and /404.html (noindex).
+-->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mathrevision.co.uk/</loc><lastmod>2026-10-12</lastmod></url>
 </urlset>

@@ -13,7 +13,7 @@ A tiny static landing site that acts as a **4-door hub** to the Math Revision fa
 Below the doors, **Revision by qualification** links straight into each site's
 course hubs and topic pages (the hub's job for search: one crawlable page that
 points at every site's key pages). SEO files: `robots.txt` (explicit Allow for AI crawlers), `llms.txt` (summary
-of the family for AI assistants), `sitemap.xml`, `404.html`, `img/og-image.jpg`
+of the family for AI assistants), `sitemap.xml` (every indexable page; `<lastmod>` = the date the page's file last changed in git), `indexnow-key.txt` (IndexNow key, read at run time by the main repo's IndexNow submit; do not rename or move it), `404.html`, `img/og-image.jpg`
 (1200×630), and an Organization + Person + WebSite JSON-LD `@graph` in
 `index.html` using the same `@id`s as the four sites
 (`https://mathrevision.co.uk/#org`, `#pete-bromfield`; source of truth:
