@@ -1,23 +1,37 @@
 # Math Revision Hub — `mathrevision.co.uk`
 
-A tiny static landing site that acts as a **4-door hub** to the Math Revision family of curriculum-specific maths revision sites:
+A tiny static landing site (no JavaScript) that acts as a **5-door hub** to the Math Revision family of curriculum-specific maths revision sites:
 
 | Door | Domain | Status |
 | --- | --- | --- |
-| **IB Math Revision** | [ibmathrevision.com](https://ibmathrevision.com) | Live — links out |
+| **IB Math Revision** | [ibmathrevision.com](https://ibmathrevision.com) | Live — links out (DP, plus MYP 4-5 at `/myp`; mypmathrevision.com redirects there) |
 | **A Level Math Revision** | [alevelmathrevision.com](https://alevelmathrevision.com) | Live — links out |
 | **IGCSE Math Revision** | [igcsemathrevision.com](https://igcsemathrevision.com) | Live — links out |
 | **CBSE Math Revision** | [cbsemathrevision.com](https://cbsemathrevision.com) | Live — links out |
+| **AP Math Revision** | [apmathrevision.com](https://apmathrevision.com) | Live since 8 Nov 2026 — links out |
 | **GCSE Maths** | gcsemathrevision.com → 301 to `https://mathrevision.co.uk/gcse` | Coming soon — holding page `gcse.html` (noindex, not in sitemap) |
 
-Below the doors, **Revision by qualification** links straight into each site's
+Page order: hero with the "free until your 2027 exams" dates, the five site
+cards (what each covers, its free-until date, links to the site and its plans),
+GCSE "coming soon", **For teachers and schools** (free teacher tools, the week
+planner, free school licences until July 2027 per site), live screenshots
+(`img/teaser-*.jpg`, refreshed weekly by `refresh-teasers.yml`), then
+**Revision by qualification** links straight into each site's
 course hubs and topic pages (the hub's job for search: one crawlable page that
 points at every site's key pages). SEO files: `robots.txt` (explicit Allow for AI crawlers), `llms.txt` (summary
 of the family for AI assistants), `sitemap.xml` (every indexable page; `<lastmod>` = the date the page's file last changed in git), `indexnow-key.txt` (IndexNow key, read at run time by the main repo's IndexNow submit; do not rename or move it), `404.html`, `img/og-image.jpg`
 (1200×630), and an Organization + Person + WebSite JSON-LD `@graph` in
-`index.html` using the same `@id`s as the four sites
+`index.html` using the same `@id`s as the sites
 (`https://mathrevision.co.uk/#org`, `#pete-bromfield`; source of truth:
 `scripts/seo/identity.js` in the main repo).
+
+**Facts on the page** (counts, free-until dates, licence terms) are copied from
+the live sites and the main repo (`js/plans.js`, `js/free-until-exams.js`,
+each site's plans and schools pages). No prices on the hub: they change (December
+offer, January prices), so each card links to its site's plans page instead.
+When the free-until window ends (31 May / 30 June / 21 May 2027; CBSE March
+2027 board exams) or the school-licence terms change, update the hero panel,
+the cards, the teachers section and `llms.txt`.
 
 **GCSE launch checklist:** remove `noindex` from `gcse.html` (or replace it with
 the real site), add `/gcse` to `sitemap.xml`, turn the home-page "Coming soon"
@@ -57,8 +71,9 @@ python3 -m http.server 8000
 
 - [x] IB door live
 - [x] A Level, IGCSE and CBSE doors live
+- [x] AP door live (8 Nov 2026)
 - [ ] GCSE site (gcsemathrevision.com) — in private build; launch when excellent
 
 ---
 
-© 2026 Pete Bromfield · [pbromfield@ibmathrevision.com](mailto:pbromfield@ibmathrevision.com)
+© 2026 Pete Bromfield · [hello@mathrevision.co.uk](mailto:hello@mathrevision.co.uk)

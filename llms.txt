@@ -1,19 +1,24 @@
 # Math Revision
 
-> Math Revision (mathrevision.co.uk) is a family of four independent maths revision sites, run by Pete Bromfield, a Director of Studies and former Head of Maths with IB examining experience: IB Math Revision (IB Diploma Programme Mathematics, AA and AI, SL and HL), A Level Math Revision (UK A Level and Pearson Edexcel International A Level), IGCSE Math Revision (Pearson Edexcel International GCSE 4MA1 and Cambridge IGCSE 0580) and CBSE Math Revision (CBSE Class 9 to 12). Each site has original exam-style questions with full mark schemes, plus free practice, formula sheets and topic pages that need no sign-up. Signing up is free, with no card, and one account works on all four sites; paid plans add the full question bank and progress tracking. Independent: not affiliated with, endorsed by or connected to the International Baccalaureate (IB), Pearson Edexcel, Cambridge, AQA, OCR, CBSE or NCERT.
+> Math Revision (mathrevision.co.uk) is a family of five independent maths revision sites, run by Pete Bromfield, a Director of Studies and former Head of Maths with IB examining experience: IB Math Revision (IB Diploma Programme Mathematics, AA and AI, SL and HL, plus MYP 4-5), A Level Math Revision (UK A Level and Pearson Edexcel International A Level), IGCSE Math Revision (Pearson Edexcel International GCSE 4MA1 and Cambridge IGCSE 0580), CBSE Math Revision (CBSE Class 9 to 12) and AP Math Revision (AP Precalculus, AP Calculus AB and BC, AP Statistics). Each site has original exam-style questions with full mark schemes, plus free practice, formula sheets and topic pages that need no sign-up. Signing up is free, with no card. Independent: not affiliated with, endorsed by or connected to the International Baccalaureate (IB), Pearson Edexcel, Cambridge, AQA, OCR, CBSE, NCERT or College Board.
 
-All questions, worked solutions and mark schemes on the four sites are original. The sites do not host exam board past papers or mark schemes; they link to the official copies only. A GCSE Maths site (AQA, Edexcel and OCR, Foundation and Higher) is being built and has no launch date yet; https://mathrevision.co.uk/gcse is its holding page.
+Free until the 2027 exams: with a free account, everything except AI marking is free on IB Math Revision until 31 May 2027, on A Level Math Revision and IGCSE Math Revision until 30 June 2027, and on AP Math Revision until May 21, 2027 (everything except AI scoring). CBSE Math Revision is free for every CBSE student until the March 2027 board exams. Paid plans add AI marking; prices are on each site's plans page.
+
+Teachers and schools: the IB, A Level, IGCSE and CBSE sites have free teacher tools (a class with a class code, homework, a markbook, a lesson calendar and week planner, and a live class quiz) and free school licences for up to 100 students until July 2027 (IB licences for this term are full; there is a January waiting list). AP teachers get ready-made lessons, worksheets and review games free.
+
+All questions, worked solutions and mark schemes on the sites are original. The sites do not host exam board past papers or mark schemes; they link to the official copies only. A GCSE Maths site (AQA, Edexcel and OCR, Foundation and Higher) is being built and has no launch date yet; https://mathrevision.co.uk/gcse is its holding page.
 
 Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). Contact: hello@mathrevision.co.uk.
 
-## The four sites
+## The five sites
 
-- [IB Math Revision](https://ibmathrevision.com/): IB Diploma Maths, Analysis and Approaches (AA) and Applications and Interpretation (AI), SL and HL
+- [IB Math Revision](https://ibmathrevision.com/): IB Diploma Maths, Analysis and Approaches (AA) and Applications and Interpretation (AI), SL and HL; 4,300+ exam-style questions with full mark schemes; MYP 4-5 maths
 - [A Level Math Revision](https://alevelmathrevision.com/): UK A Level Maths (AQA, Edexcel and OCR content) and Edexcel International A Level (IAL)
-- [IGCSE Math Revision](https://igcsemathrevision.com/): Edexcel International GCSE Maths A (4MA1) and Cambridge IGCSE Maths (0580)
-- [CBSE Math Revision](https://cbsemathrevision.com/): CBSE Class 9, 10, 11 and 12 Maths, chapter by chapter, no calculator
+- [IGCSE Math Revision](https://igcsemathrevision.com/): Edexcel International GCSE Maths A (4MA1) and Cambridge IGCSE Maths (0580), Higher and Foundation, plus Additional Maths
+- [CBSE Math Revision](https://cbsemathrevision.com/): CBSE Class 9, 10, 11 and 12 Maths, chapter by chapter, no calculator; 4,100+ original step-marked questions
+- [AP Math Revision](https://apmathrevision.com/): AP Precalculus, AP Calculus AB, AP Calculus BC and AP Statistics, with full practice exams and scoring guides
 
-## IB Diploma Maths (free)
+## IB Diploma and MYP Maths (free)
 
 - [Free IB Maths practice exams (PDF)](https://ibmathrevision.com/free-practice-exams): Printable practice exams with full mark schemes, no sign-up
 - [AA SL questions by topic](https://ibmathrevision.com/slaa/questions): Exam-style questions with worked solutions
@@ -22,12 +27,13 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [AI HL questions by topic](https://ibmathrevision.com/hlai/questions): Exam-style questions with worked solutions
 - [IB Maths formula booklets](https://ibmathrevision.com/formula-booklets): Formula sheets for each course
 - [5-minute check](https://ibmathrevision.com/start): A short diagnostic that shows which topics to revise first
+- [MYP 4-5 maths](https://ibmathrevision.com/myp): Standard and extended, every topic with worked solutions
 
 ## A Level Maths (free)
 
 - [Free A Level Maths practice exams (PDF)](https://alevelmathrevision.com/alevel-frontend/free-practice-exams): Printable practice exams with full mark schemes, no sign-up
 - [UK A Level Maths](https://alevelmathrevision.com/alevel-frontend/uk): Pure, Statistics and Mechanics topics for Year 12 and Year 13
-- [Edexcel International A Level Maths](https://alevelmathrevision.com/alevel-frontend/ial): Unit-by-unit revision for P1 to P4, M1 and S1
+- [Edexcel International A Level Maths](https://alevelmathrevision.com/alevel-frontend/ial): Unit-by-unit revision for the IAL units
 - [5-minute diagnostic](https://alevelmathrevision.com/alevel-frontend/diagnose-alevel): Shows which topics to revise first
 - [A Level Maths formula sheets](https://alevelmathrevision.com/alevel-frontend/formula-booklets): Formula sheets for UK A Level and IAL
 - [Bridging course](https://alevelmathrevision.com/alevel-frontend/bridging): From GCSE or IGCSE Higher to A Level Maths
@@ -43,12 +49,22 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 
 ## CBSE Maths (free)
 
+- [CBSE Class 9 Maths](https://cbsemathrevision.com/class-9): Chapter-by-chapter questions with step-marked solutions
 - [CBSE Class 10 Maths](https://cbsemathrevision.com/class-10): Chapter-by-chapter questions with step-marked solutions
+- [CBSE Class 11 Maths](https://cbsemathrevision.com/class-11): Chapter-by-chapter questions with step-marked solutions
 - [CBSE Class 12 Maths](https://cbsemathrevision.com/class-12): Chapter-by-chapter questions with step-marked solutions
 - [CBSE Maths formula sheets](https://cbsemathrevision.com/formula-booklets): Formula sheets for Class 9 to 12
+
+## AP Math (free)
+
+- [AP Precalculus](https://apmathrevision.com/precalculus): Unit notes, practice questions with worked answers and practice exams
+- [AP Calculus AB](https://apmathrevision.com/calculus-ab): Unit notes, practice questions with worked answers and practice exams
+- [AP Calculus BC](https://apmathrevision.com/calculus-bc): Unit notes, practice questions with worked answers and practice exams
+- [AP Statistics](https://apmathrevision.com/statistics): Unit notes, practice questions with worked answers and practice exams
+- [Free AP practice](https://apmathrevision.com/practice): Practice questions with worked answers and scoring guides
 
 ## About
 
 - [Pete Bromfield](https://ibmathrevision.com/author-pete-bromfield): Who writes and checks the questions
-- [About Math Revision](https://ibmathrevision.com/about): The four sites, what is free, what paid plans add, and independence
+- [About Math Revision](https://ibmathrevision.com/about): What is free, what paid plans add, and independence
 - [GCSE Maths (coming soon)](https://mathrevision.co.uk/gcse): Holding page for the GCSE site, with what to use today

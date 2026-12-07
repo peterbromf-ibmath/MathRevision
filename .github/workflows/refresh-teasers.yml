@@ -1,9 +1,9 @@
 name: Refresh live-site teasers
 
 # Every Sunday 07:00 UTC — re-captures the ibmathrevision.com,
-# alevelmathrevision.com, igcsemathrevision.com and cbsemathrevision.com hero
-# screenshots and commits them back so the mathrevision.co.uk "A peek at the
-# real thing" cards always show the current state of the live sites.
+# alevelmathrevision.com, igcsemathrevision.com, cbsemathrevision.com and
+# apmathrevision.com home-page screenshots and commits them back so the
+# mathrevision.co.uk "The live sites today" cards show the live sites.
 
 on:
   schedule:
@@ -44,9 +44,7 @@ jobs:
             { url: 'https://alevelmathrevision.com/',          out: 'img/teaser-alevel.jpg' },
             { url: 'https://igcsemathrevision.com/',           out: 'img/teaser-igcse.jpg' },
             { url: 'https://cbsemathrevision.com/',            out: 'img/teaser-cbse.jpg' },
-            { url: 'https://ibmathrevision.com/practice.html', out: 'img/feature-practice.jpg' },
-            { url: 'https://ibmathrevision.com/path-to-7.html',out: 'img/feature-path-to-7.jpg' },
-            { url: 'https://ibmathrevision.com/jeopardy.html', out: 'img/feature-live-game.jpg' },
+            { url: 'https://apmathrevision.com/',              out: 'img/teaser-ap.jpg' },
           ];
           (async () => {
             const browser = await chromium.launch();
@@ -61,6 +59,9 @@ jobs:
                 // is reliable for a static hero screenshot instead.
                 await page.goto(s.url, { waitUntil: 'load', timeout: 45000 });
                 await page.waitForTimeout(2500);
+                // Close the cookie banner so it isn't in the shot (essential only).
+                const essential = page.getByRole('button', { name: /essential only/i });
+                if (await essential.count()) { await essential.first().click().catch(() => {}); await page.waitForTimeout(400); }
                 await page.screenshot({ path: s.out, quality: 70, type: 'jpeg', fullPage: false });
                 console.log('captured', s.url, '→', s.out);
               } catch (e) {
@@ -76,6 +77,6 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add img/teaser-ib.jpg img/teaser-alevel.jpg img/teaser-igcse.jpg img/teaser-cbse.jpg img/feature-practice.jpg img/feature-path-to-7.jpg img/feature-live-game.jpg
-          git diff --quiet --cached || git commit -m "chore: refresh live-site + feature teaser screenshots"
+          git add img/teaser-ib.jpg img/teaser-alevel.jpg img/teaser-igcse.jpg img/teaser-cbse.jpg img/teaser-ap.jpg
+          git diff --quiet --cached || git commit -m "chore: refresh live-site teaser screenshots"
           git push
