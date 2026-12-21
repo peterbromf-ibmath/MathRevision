@@ -37,7 +37,7 @@ the cards, the teachers section and `llms.txt`.
 the real site), add `/gcse` to `sitemap.xml`, turn the home-page "Coming soon"
 card into a fifth door, and repoint gcsemathrevision.com.
 
-Underneath the doors is a founder block for **Pete Bromfield** (Director of Studies and former Head of Maths with IB examining experience; independent, not affiliated with any exam board) with a callout describing CBSE experience gained on a CIS accreditation evaluation team at a CBSE school.
+Underneath the doors is a founder block for **Pete Bromfield** (Acting Head of Senior School and former Head of Maths with IB examining experience; independent, not affiliated with any exam board) with a callout describing CBSE experience gained on a CIS accreditation evaluation team at a CBSE school.
 
 ---
 
