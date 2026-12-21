@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The weekly teaser refresh pushes with GITHUB_TOKEN, which does not
+  # trigger the push event above, so deploy when that workflow succeeds.
+  workflow_run:
+    workflows: ["Refresh live-site teasers"]
+    types: [completed]
 
 permissions:
   contents: read
@@ -16,6 +21,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
