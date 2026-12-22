@@ -13,7 +13,10 @@ A tiny static landing site (no JavaScript) that acts as a **5-door hub** to the 
 
 Page order: hero with the "free until your 2027 exams" dates, the five site
 cards (what each covers, its free-until date, links to the site and its plans),
-GCSE "coming soon", **For teachers and schools** (free teacher tools, the week
+GCSE "coming soon", **Try a question from each site** (one free question per
+site with a no-JavaScript "Show answer" reveal and a link to that topic's
+questions page; picked each week by `scripts/refresh-question-teasers.mjs`, see
+below), **For teachers and schools** (free teacher tools, the week
 planner, free school licences until July 2027 per site), live screenshots
 (`img/teaser-*.jpg`, refreshed weekly by `refresh-teasers.yml`), then
 **Revision by qualification** links straight into each site's
@@ -47,6 +50,28 @@ Underneath the doors is a founder block for **Pete Bromfield** (Acting Head of S
 - Pages: [`index.html`](./index.html), [`gcse.html`](./gcse.html) (served at `/gcse`), [`404.html`](./404.html).
 - Assets in [`img/`](./img/), [`logo.png`](./logo.png), [`favicon.png`](./favicon.png).
 - `CNAME` → `mathrevision.co.uk` (for GitHub Pages custom domain).
+
+## Weekly question teasers
+
+`scripts/refresh-question-teasers.mjs` (run every Sunday by
+`refresh-teasers.yml`, before the screenshots) picks one question per site from
+pages each site already publishes free, with the answer and method copied from
+the page: IB topic `-questions` pages (worked examples), A Level IAL unit
+`-questions` pages (M1/A1 mark scheme), IGCSE 4MA1/0580 `-questions` pages
+(worked examples), CBSE Class 10/12 MCQ chapter pages (answer and "Why" line)
+and AP question-bank pages (answer and explanation). It finds the pages through
+each site's sitemap, turns the LaTeX into plain HTML (Unicode, `<sup>`, `<sub>`;
+the hub loads no MathJax), and skips anything it cannot render cleanly or that
+needs a diagram, table, the answer options or several parts. The pick changes
+with the ISO week; if a site cannot be read, its current teaser stays. It writes
+between the `<!-- qteaser:SITE -->` markers in `index.html` and bumps `/` in
+`sitemap.xml`.
+
+```bash
+node scripts/refresh-question-teasers.mjs --dry          # show this week's picks, write nothing
+TEASER_DATE=2027-01-10 node scripts/refresh-question-teasers.mjs --dry
+node scripts/refresh-question-teasers.mjs --audit=ib     # list every usable IB question
+```
 
 ## Local preview
 
