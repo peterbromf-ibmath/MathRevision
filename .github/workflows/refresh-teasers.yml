@@ -1,9 +1,13 @@
 name: Refresh live-site teasers
 
-# Every Sunday 07:00 UTC — re-captures the ibmathrevision.com,
-# alevelmathrevision.com, igcsemathrevision.com, cbsemathrevision.com and
-# apmathrevision.com home-page screenshots and commits them back so the
-# mathrevision.co.uk "The live sites today" cards show the live sites.
+# Every Sunday 07:00 UTC:
+# 1. picks this week's "Try a question from each site" teasers: one free
+#    question with its answer from each subject site's public question pages
+#    (scripts/refresh-question-teasers.mjs), written into index.html;
+# 2. re-captures the ibmathrevision.com, alevelmathrevision.com,
+#    igcsemathrevision.com, cbsemathrevision.com and apmathrevision.com
+#    home-page screenshots for the "The live sites today" cards;
+# and commits both back.
 
 on:
   schedule:
@@ -28,6 +32,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      - name: Pick this week's question teasers
+        run: node scripts/refresh-question-teasers.mjs
 
       - name: Install Playwright + Chromium
         run: |
@@ -77,6 +84,6 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add img/teaser-ib.jpg img/teaser-alevel.jpg img/teaser-igcse.jpg img/teaser-cbse.jpg img/teaser-ap.jpg
-          git diff --quiet --cached || git commit -m "chore: refresh live-site teaser screenshots"
+          git add img/teaser-ib.jpg img/teaser-alevel.jpg img/teaser-igcse.jpg img/teaser-cbse.jpg img/teaser-ap.jpg index.html sitemap.xml
+          git diff --quiet --cached || git commit -m "chore: refresh weekly question teasers and live-site screenshots"
           git push

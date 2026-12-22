@@ -214,6 +214,25 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
 .soon strong { color: var(--heading); display: block; font-size: 1rem; }
 .pill { flex: none; font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: rgba(94,200,255,.18); color: var(--heading); border: 1px solid rgba(94,200,255,.55); }
 
+/* Try a question (one per site, refreshed weekly by scripts/refresh-question-teasers.mjs) */
+.tz-section { padding-top: 0; }
+.tz-h { font-size: 1.25rem; margin: 0 0 4px; }
+.tz-lede { color: var(--muted); margin: 0 0 18px; font-size: .95rem; }
+.tz-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; }
+.tz { display: flex; flex-direction: column; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; font-size: .92rem; }
+.tz-meta { margin: 0 0 6px; color: var(--muted); font-size: .78rem; font-weight: 700; line-height: 1.35; }
+.tz-q { margin: 0 0 10px; color: var(--text); overflow-wrap: anywhere; }
+.tz sup, .tz sub { font-size: .72em; line-height: 0; }
+.tz-a { margin: 0 0 10px; border-top: 1px solid var(--line); padding-top: 8px; }
+.tz-a summary { cursor: pointer; font-weight: 700; color: var(--link); min-height: 32px; display: flex; align-items: center; }
+.tz-a summary::-webkit-details-marker { display: none; }
+.tz-a summary::before { content: "▸"; margin-right: 6px; font-size: .8em; }
+.tz-a[open] summary::before { content: "▾"; }
+.tz-a p { margin: 6px 0 0; overflow-wrap: anywhere; }
+.tz-m { color: var(--muted); font-size: .88rem; }
+.tz-more { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 700; font-size: .88rem; text-decoration: none; }
+.tz-more:hover { text-decoration: underline; }
+
 /* Teachers */
 .teachers { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .t-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
@@ -272,6 +291,7 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
   .shots { grid-template-columns: repeat(3, 1fr); }
   .quals { grid-template-columns: 1fr 1fr; }
   .t-grid { grid-template-columns: 1fr; }
+  .tz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
   .wrap { padding: 0 16px; }
@@ -282,7 +302,7 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
   .cta .btn { flex: 1 1 100%; }
   .soon > span:not(.pill) { flex-basis: calc(100% - 54px); }
   .soon .pill { margin-left: 54px; }
-  .sites, .quals, .t-features { grid-template-columns: 1fr; }
+  .sites, .quals, .t-features, .tz-grid { grid-template-columns: 1fr; }
   .qual ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 14px; }
   .qual li a { font-size: .88rem; }
   .site:nth-child(5) { grid-column: auto; }
@@ -397,6 +417,55 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
       <span><strong>GCSE Maths revision</strong>AQA, Edexcel and OCR, Foundation and Higher. Being built now.</span>
       <span class="pill">Coming soon</span>
     </a>
+  </div>
+</section>
+
+<section class="section tz-section" id="try-a-question" aria-labelledby="tz-h" data-testid="question-teasers">
+  <div class="wrap">
+    <h2 class="tz-h" id="tz-h">Try a question from each site</h2>
+    <p class="tz-lede">One short question from each site&rsquo;s free questions, changed every week. Open the answer when you have tried it.</p>
+    <div class="tz-grid">
+<!-- qteaser:ib -->
+<article class="tz" data-testid="qteaser-ib">
+  <p class="tz-meta">IB Maths AA SL · Discrete Random Variables</p>
+  <p class="tz-q">A game costs €3. Prize distribution: P(W=0)=0.4, P(W=2)=0.3, P(W=5)=0.2, P(W=A)=0.1. Given the game is fair, find A.</p>
+  <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> A = 14</p><p class="tz-m">Fair game: E(W) = 3 (cost of play). Set up: 0(0.4) + 2(0.3) + 5(0.2) + A(0.1) = 3. Simplify: 1.6 + 0.1A = 3. Solve: 0.1A = 1.4 ⇒ A = 14.</p></details>
+  <a class="tz-more" href="https://ibmathrevision.com/slaa/discrete-random-variables-questions?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-ib">More IB questions like this <span aria-hidden="true">→</span></a>
+</article>
+<!-- /qteaser:ib -->
+<!-- qteaser:alevel -->
+<article class="tz" data-testid="qteaser-alevel">
+  <p class="tz-meta">A Level · IAL M1 · Statics of a Particle</p>
+  <p class="tz-q">A particle rests in limiting equilibrium on a rough plane inclined at an angle θ to the horizontal. No other forces act on the particle. Show that the coefficient of friction μ = tan θ.</p>
+  <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> μ = (sin θ)/(cos θ) = tan θ</p><p class="tz-m">Resolving parallel (F = mg sin θ) and perpendicular (R = mg cos θ) and using F = μ R.</p></details>
+  <a class="tz-more" href="https://alevelmathrevision.com/alevel-frontend/units/m1/statics-particle-questions?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-alevel">More A Level questions like this <span aria-hidden="true">→</span></a>
+</article>
+<!-- /qteaser:alevel -->
+<!-- qteaser:igcse -->
+<article class="tz" data-testid="qteaser-igcse">
+  <p class="tz-meta">IGCSE Edexcel 4MA1 · Mean, Median and Mode</p>
+  <p class="tz-q">Estimate the mean for: 0&lt;x≤10: 5; 10&lt;x≤20: 8; 20&lt;x≤30: 7.</p>
+  <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> 16</p><p class="tz-m">Midpoints 5, 15, 25. Σ fx=25+120+175=320. Mean ≈320÷20=16.</p></details>
+  <a class="tz-more" href="https://igcsemathrevision.com/igcse-frontend/4ma1/mean-median-and-mode-questions?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-igcse">More IGCSE questions like this <span aria-hidden="true">→</span></a>
+</article>
+<!-- /qteaser:igcse -->
+<!-- qteaser:cbse -->
+<article class="tz" data-testid="qteaser-cbse">
+  <p class="tz-meta">CBSE Class 10 · Triangles</p>
+  <p class="tz-q">In △ ABC, DE ∥ BC, D on AB, E on AC. If AD = 3 cm, AB = 9 cm and AC = 12 cm, then AE is</p>
+  <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> 4 cm</p><p class="tz-m">By BPT, AD/AB = AE/AC.</p></details>
+  <a class="tz-more" href="https://cbsemathrevision.com/class-10/mcq-questions/triangles?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-cbse">More CBSE questions like this <span aria-hidden="true">→</span></a>
+</article>
+<!-- /qteaser:cbse -->
+<!-- qteaser:ap -->
+<article class="tz" data-testid="qteaser-ap">
+  <p class="tz-meta">AP Calculus AB · Separation of Variables and Exponential Models</p>
+  <p class="tz-q">The temperature of an object satisfies dT/dt=−0.1(T−70), with T(0)=200 degrees Fahrenheit and t in minutes. What is T(10)?</p>
+  <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> 117.824</p><p class="tz-m">The solution is T(t)=70+130e<sup>−0.1t</sup>, so T(10)=70+130e<sup>−1</sup>≈117.824 degrees Fahrenheit.</p></details>
+  <a class="tz-more" href="https://apmathrevision.com/question-bank/calculus-ab/separation-of-variables-and-exponential-models?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-ap">More AP questions like this <span aria-hidden="true">→</span></a>
+</article>
+<!-- /qteaser:ap -->
+    </div>
   </div>
 </section>
 
