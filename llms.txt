@@ -26,6 +26,8 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [AA HL questions by topic](https://ibmathrevision.com/hlaa/questions): Exam-style questions with worked solutions
 - [AI HL questions by topic](https://ibmathrevision.com/hlai/questions): Exam-style questions with worked solutions
 - [IB Maths formula booklets](https://ibmathrevision.com/formula-booklets): Formula sheets for each course
+- [Free IB Maths downloads](https://ibmathrevision.com/free-downloads): Printable packs, formula books and posters, with a picture of each
+- [IB Maths classroom posters](https://ibmathrevision.com/maths-posters/) and [maths jokes](https://ibmathrevision.com/maths-jokes/): Free PDFs, A4 and A3
 - [5-minute check](https://ibmathrevision.com/start): A short diagnostic that shows which topics to revise first
 - [MYP 4-5 maths](https://ibmathrevision.com/myp): Standard and extended, every topic with worked solutions
 
@@ -36,6 +38,7 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [Edexcel International A Level Maths](https://alevelmathrevision.com/alevel-frontend/ial): Unit-by-unit revision for the IAL units
 - [5-minute diagnostic](https://alevelmathrevision.com/alevel-frontend/diagnose-alevel): Shows which topics to revise first
 - [A Level Maths formula sheets](https://alevelmathrevision.com/alevel-frontend/formula-booklets): Formula sheets for UK A Level and IAL
+- [Free A Level Maths downloads](https://alevelmathrevision.com/alevel-frontend/free-downloads): Printable packs with a picture of each
 - [Bridging course](https://alevelmathrevision.com/alevel-frontend/bridging): From GCSE or IGCSE Higher to A Level Maths
 
 ## IGCSE Maths (free)
@@ -44,6 +47,7 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [Edexcel 4MA1 questions by topic](https://igcsemathrevision.com/igcse-frontend/4ma1/questions): Exam-style questions with worked solutions
 - [Cambridge 0580 questions by topic](https://igcsemathrevision.com/igcse-frontend/0580/questions): Exam-style questions with worked solutions
 - [IGCSE Maths formula sheets](https://igcsemathrevision.com/formula-booklets): Formula sheets for 4MA1 and 0580
+- [Free IGCSE Maths downloads](https://igcsemathrevision.com/free-downloads): Printable topic packs and mixed packs for 4MA1 and 0580
 - [IGCSE vs GCSE Maths](https://igcsemathrevision.com/igcse-frontend/igcse-vs-gcse-maths): How International GCSE and GCSE Maths differ
 - [How to pass GCSE Maths](https://igcsemathrevision.com/igcse-frontend/pass-gcse-maths): Grade 4 basics, practice and a revision plan
 
@@ -54,6 +58,8 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [CBSE Class 11 Maths](https://cbsemathrevision.com/class-11): Chapter-by-chapter questions with step-marked solutions
 - [CBSE Class 12 Maths](https://cbsemathrevision.com/class-12): Chapter-by-chapter questions with step-marked solutions
 - [CBSE Maths formula sheets](https://cbsemathrevision.com/formula-booklets): Formula sheets for Class 9 to 12
+- [Free CBSE Maths downloads](https://cbsemathrevision.com/free-downloads): Printable packs for Class 9 to 12
+- [CBSE Maths posters](https://cbsemathrevision.com/cbse-frontend/maths-posters): Free classroom posters, A4 and A3
 
 ## AP Math (free)
 
@@ -62,6 +68,8 @@ Who runs it: Pete Bromfield (https://ibmathrevision.com/author-pete-bromfield). 
 - [AP Calculus BC](https://apmathrevision.com/calculus-bc): Unit notes, practice questions with worked answers and practice exams
 - [AP Statistics](https://apmathrevision.com/statistics): Unit notes, practice questions with worked answers and practice exams
 - [Free AP practice](https://apmathrevision.com/practice): Practice questions with worked answers and scoring guides
+- [Free AP Math downloads](https://apmathrevision.com/free-downloads): Printable packs, US Letter
+- [AP math posters](https://apmathrevision.com/math-posters): Exam-habit posters and math jokes, US Letter and 11 x 17
 
 ## About
 
