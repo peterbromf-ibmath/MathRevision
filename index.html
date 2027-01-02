@@ -78,8 +78,8 @@
    "name": "Pete Bromfield",
    "url": "https://ibmathrevision.com/author-pete-bromfield",
    "image": "https://mathrevision.co.uk/img/pete-bromfield-square.jpg",
-   "jobTitle": "Acting Head of Senior School; former Head of Maths",
-   "description": "Acting Head of Senior School and former Head of Maths with IB examining experience, at an IB Continuum school; also a former Head of Sixth Form and IBDP Coordinator, and a Council of International Schools (CIS) accreditation evaluator. Writes or reviews every question on the Math Revision sites, which are independent and not affiliated with or endorsed by any exam board.",
+   "jobTitle": "Acting Head of Secondary; former IB Coordinator; former Head of Maths",
+   "description": "Acting Head of Secondary, former IB Coordinator and former Head of Maths, with IB examining experience, at an IB Continuum school; also a former Head of Sixth Form, and a Council of International Schools (CIS) accreditation evaluator. Writes or reviews every question on the Math Revision sites, which are independent and not affiliated with or endorsed by any exam board.",
    "knowsAbout": [
     "IB Diploma Programme Mathematics",
     "IB MYP Mathematics",
@@ -187,32 +187,43 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
 .free-line { margin: 20px 0 0; padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; color: var(--muted); font-size: .93rem; }
 .free-line strong { color: var(--heading); }
 
-/* Site cards */
-.sites { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
-.site { grid-column: span 2; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; position: relative; }
-.site:nth-child(4), .site:nth-child(5) { grid-column: span 3; }
-.site-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
-.site-head img { width: 56px; height: 56px; border-radius: 12px; background: #fff; border: 1px solid var(--line); flex: none; }
-.site h3 { margin: 0; font-size: 1.2rem; }
-.site .domain { margin: 0; color: var(--muted); font-size: .85rem; font-weight: 600; }
-.site .courses { margin: 0 0 12px; font-weight: 600; color: var(--text); font-size: .95rem; }
-.site ul { margin: 0 0 16px; padding: 0; list-style: none; }
-.site li { position: relative; padding-left: 22px; margin: 6px 0; color: var(--muted); font-size: .93rem; }
-.site li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 10px; height: 6px; border: solid var(--ok); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
-.site .free { margin: 0 0 18px; font-size: .88rem; color: var(--text); background: var(--surface-2); border-radius: 10px; padding: 8px 12px; }
-.site .actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
-.site .actions a { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: .93rem; }
-.site .actions .go { background: var(--navy); color: #fff; }
-.site .actions .go:hover { background: var(--blue); }
-.site .actions .more { color: var(--link); border: 1px solid var(--line); }
-.site .actions .more:hover { border-color: var(--link); }
-@media (prefers-color-scheme: dark) { .site .actions .go { background: var(--sky); color: #062559; } .site .actions .go:hover { background: #8fd8ff; } }
-.soon { display: flex; align-items: center; gap: 14px; margin-top: 20px; padding: 16px 20px; border: 1px dashed var(--line); border-radius: var(--radius); color: var(--text); text-decoration: none; min-height: 44px; }
-.soon:hover { border-color: var(--link); }
-.soon img { width: 40px; height: 40px; flex: none; background: #fff; border-radius: 8px; }
-.soon > span:not(.pill) { flex: 1; min-width: 0; color: var(--muted); font-size: .93rem; }
-.soon strong { color: var(--heading); display: block; font-size: 1rem; }
-.pill { flex: none; font-size: .7rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: rgba(94,200,255,.18); color: var(--heading); border: 1px solid rgba(94,200,255,.55); }
+/* Print something good: one real poster or pack from each site (1 January 2027) */
+.pr { background: #062559; color: #e8eefb; }
+.pr .section-h { color: #fff; } .pr .wrap > p { max-width: 62ch; margin: 8px 0 26px; color: #d3ddf3; }
+.pr ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 26px 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 700px) { .pr ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } } @media (min-width: 1000px) { .pr ul { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.pr-pic { display: block; } .pr-pic img { display: block; width: 100%; height: auto; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; border-radius: 8px; box-shadow: 0 8px 22px rgba(0,0,0,.35); } .pr-pic:hover img { outline: 3px solid #5ec8ff; outline-offset: 3px; }
+.pr h3 { color: #fff; font-size: 1.15rem; margin: 14px 0 2px; } .pr li p { margin: 0; display: flex; flex-wrap: wrap; gap: 0 14px; }
+.pr li p a { color: #9bdcff; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.pr + .tz-section { padding-top: 56px; }
+@media (max-width: 699px) { .pr li:last-child { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; align-content: start; } .pr li:last-child .pr-pic { grid-row: 1 / 4; } .pr li:last-child h3 { margin-top: 0; align-self: end; } }
+/* Three doors (plan job HB1): student, teacher, parent. Radio buttons and CSS; works without JavaScript. */
+.doors-wrap { max-width: 940px; }
+.doors { position: relative; }
+.doors > input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.tabs { display: flex; gap: 6px; border-bottom: 3px solid var(--navy); }
+.tabs label { flex: 1; text-align: center; min-height: 48px; padding: 12px 6px; font-weight: 700; cursor: pointer; background: var(--surface-2); color: var(--heading); border-radius: 10px 10px 0 0; }
+.panel { display: none; padding: 22px 0 0; }
+.panel h2 { font-size: 1.35rem; margin: 0; }
+.panel p { margin: 4px 0 14px; color: var(--muted); }
+.panel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.panel li a { display: flex; align-items: center; gap: 14px; min-height: 60px; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.panel li a:hover { border-color: var(--link); }
+.panel li b { flex: none; width: 104px; align-self: stretch; display: flex; align-items: center; justify-content: center; background: var(--c); color: var(--i); font-size: 1.1rem; }
+.panel li span { flex: 1; padding: 8px 0; }
+.panel li em { font-style: normal; font-weight: 700; color: var(--link); padding-right: 16px; }
+.panel .after { margin: 16px 0 0; }
+.panel .after strong { color: var(--heading); }
+#who-student:checked ~ .p-student, #who-teacher:checked ~ .p-teacher, #who-parent:checked ~ .p-parent { display: block; }
+#who-student:checked ~ .tabs label[for=who-student], #who-teacher:checked ~ .tabs label[for=who-teacher], #who-parent:checked ~ .tabs label[for=who-parent] { background: var(--navy); color: #fff; }
+#who-student:focus-visible ~ .tabs label[for=who-student], #who-teacher:focus-visible ~ .tabs label[for=who-teacher], #who-parent:focus-visible ~ .tabs label[for=who-parent] { outline: 3px solid var(--sky); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) { .tabs { border-color: var(--sky); } #who-student:checked ~ .tabs label[for=who-student], #who-teacher:checked ~ .tabs label[for=who-teacher], #who-parent:checked ~ .tabs label[for=who-parent] { background: var(--sky); color: #062559; } }
+.how ol { margin: 14px 0; padding-left: 22px; }
+.how li { margin: 6px 0; }
+.how p { color: var(--muted); margin: 0; }
+@media (max-width: 680px) { .panel li b { width: 84px; font-size: 1rem; } }
+
+.teachers { background: var(--surface); border-top: 1px solid var(--line); }
 
 /* Try a question (one per site, refreshed weekly by scripts/refresh-question-teasers.mjs) */
 .tz-section { padding-top: 0; }
@@ -232,30 +243,6 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
 .tz-m { color: var(--muted); font-size: .88rem; }
 .tz-more { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 700; font-size: .88rem; text-decoration: none; }
 .tz-more:hover { text-decoration: underline; }
-
-/* Teachers */
-.teachers { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.t-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: start; }
-.t-features { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0; padding: 0; list-style: none; }
-.t-features li { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
-.t-features strong { display: block; color: var(--heading); margin-bottom: 2px; }
-.t-features span { color: var(--muted); font-size: .92rem; }
-.t-licence { background: var(--navy); color: #dbe7ff; border-radius: var(--radius); padding: 26px; }
-.t-licence h3 { color: #fff; margin: 0 0 8px; font-size: 1.3rem; }
-.t-licence p { margin: 0 0 16px; font-size: .95rem; }
-.t-links { list-style: none; margin: 0; padding: 0; }
-.t-links li { border-top: 1px solid rgba(255,255,255,.15); }
-.t-links a { display: flex; justify-content: space-between; gap: 10px; align-items: center; min-height: 48px; color: #fff; text-decoration: none; font-weight: 600; }
-.t-links a:hover { color: var(--sky); }
-.t-links small { color: #a9c3ee; font-weight: 500; text-align: right; }
-.t-note { margin: 16px 0 0; font-size: .85rem; color: #a9c3ee; }
-
-/* Live previews */
-.shots { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
-.shot { display: block; text-decoration: none; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-.shot:hover { border-color: var(--link); }
-.shot img { display: block; width: 100%; aspect-ratio: 14 / 9; object-fit: cover; object-position: top; background: var(--surface-2); }
-.shot span { display: block; padding: 10px 12px; font-weight: 600; font-size: .88rem; }
 
 /* By qualification */
 .quals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -321,102 +308,85 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
   <div class="wrap">
     <a href="/" class="brand" data-testid="brand-home"><img src="/img/math-revision-shield-96.png" alt="Math Revision logo" width="34" height="34">Math Revision</a>
     <nav class="topnav" aria-label="On this page">
-      <a href="#sites">Sites</a>
-      <a href="#teachers">Teachers</a>
-      <a href="#pete" class="opt">About</a>
+      <a href="#sites">Courses</a>
+      <a href="#pete">About</a>
       <a href="mailto:hello@mathrevision.co.uk" class="opt" data-testid="header-mail">Contact</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="hero" aria-labelledby="hero-h">
-  <div class="wrap">
-    <span class="eyebrow">Math Revision</span>
+<section class="hero" id="sites" aria-labelledby="hero-h">
+  <div class="wrap doors-wrap">
     <h1 id="hero-h">Free maths revision for <span>IB, A Level, IGCSE, CBSE and AP</span></h1>
-    <p class="lede" data-testid="summary">Five independent maths revision sites, one for each curriculum: original exam-style questions by topic with worked answers and full mark schemes, notes, printable practice papers, and written answers marked step by step, so you can see where the marks are. Written and checked by <span class="byline">Pete Bromfield, an Acting Head of Senior School and former Head of Maths with IB examining experience</span>.</p>
-    <div class="cta">
-      <a class="btn btn-primary" href="#sites">Choose your course <span aria-hidden="true">↓</span></a>
-      <a class="btn btn-ghost" href="#teachers">For teachers and schools</a>
+    <p class="lede" data-testid="summary">Five sites, one for each course. Most of it is free. Each site shows its own prices.</p>
+    <div class="doors" id="teachers" data-testid="doors">
+      <input type="radio" name="who" id="who-student" checked aria-label="I am a student"><input type="radio" name="who" id="who-teacher" aria-label="I am a teacher"><input type="radio" name="who" id="who-parent" aria-label="I am a parent">
+      <div class="tabs"><label for="who-student">Student</label><label for="who-teacher">Teacher</label><label for="who-parent">Parent</label></div>
+      <div class="panel p-student">
+        <h2>Which exam are you taking?</h2>
+        <p>Questions, notes and practice papers. Free, and no sign-up to start.</p>
+        <ul>
+          <li><a href="https://ibmathrevision.com/" style="--c:#1d4ed8;--i:#fff" data-testid="door-student-ib"><b>IB</b><span>IB Diploma maths: AA or AI, SL or HL. MYP too</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://alevelmathrevision.com/" style="--c:#7a2a8c;--i:#fff" data-testid="door-student-alevel"><b>A Level</b><span>AQA, Edexcel, OCR and Edexcel International</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://igcsemathrevision.com/" style="--c:#0b7355;--i:#fff" data-testid="door-student-igcse"><b>IGCSE</b><span>Cambridge 0580 and Edexcel 4MA1</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://cbsemathrevision.com/" style="--c:#ffc83d;--i:#062559" data-testid="door-student-cbse"><b>CBSE</b><span>Class 9 to 12, every chapter</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://apmathrevision.com/" style="--c:#0b2a66;--i:#fff" data-testid="door-student-ap"><b>AP</b><span>Precalculus, Calculus AB and BC, Statistics</span><em aria-hidden="true">→</em></a></li>
+        </ul>
+        <p class="after" data-testid="free-line"><strong>Free until your 2027 exams</strong>, with a free account and no card: IB 31 May, A Level and IGCSE 30 June, AP May 21, CBSE 9 March. AI marking is extra.</p>
+      </div>
+      <div class="panel p-teacher">
+        <h2>Which course do you teach?</h2>
+        <p>Lessons, starters and activities. One class of up to 30 is free, except on AP, where the lessons are free.</p>
+        <ul>
+          <li><a href="https://ibmathrevision.com/teach" style="--c:#1d4ed8;--i:#fff" data-testid="door-teacher-ib"><b>IB</b><span>Lessons, starters and a class page</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://alevelmathrevision.com/alevel-frontend/subscribe-schools-alevel" style="--c:#7a2a8c;--i:#fff" data-testid="door-teacher-alevel"><b>A Level</b><span>Class page and school licences</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://igcsemathrevision.com/igcse-frontend/teach" style="--c:#0b7355;--i:#fff" data-testid="door-teacher-igcse"><b>IGCSE</b><span>Class page, starters and printables</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://cbsemathrevision.com/cbse-frontend/teach" style="--c:#ffc83d;--i:#062559" data-testid="door-teacher-cbse"><b>CBSE</b><span>Class page and school licences</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://apmathrevision.com/lesson-library" style="--c:#0b2a66;--i:#fff" data-testid="door-teacher-ap"><b>AP</b><span>Lessons, worksheets and games, free</span><em aria-hidden="true">→</em></a></li>
+        </ul>
+        <p class="after"><strong>School licences are free until 31 July 2027</strong>, for up to 100 students. No card, and nothing renews by itself: <a href="https://ibmathrevision.com/subscribe-schools">IB</a>, <a href="https://alevelmathrevision.com/alevel-frontend/subscribe-schools-alevel">A Level</a>, <a href="https://igcsemathrevision.com/igcse-frontend/pricing?request=free-licence#pilot">IGCSE</a>, <a href="https://cbsemathrevision.com/schools">CBSE</a>.</p>
+        <p class="after">For your wall: <a href="#print">posters and maths jokes</a>.</p>
+      </div>
+      <div class="panel p-parent">
+        <h2>Which exam is your child taking?</h2>
+        <p>Not sure? It is on their school report, or ask their maths teacher.</p>
+        <ul>
+          <li><a href="https://ibmathrevision.com/parents" style="--c:#1d4ed8;--i:#fff" data-testid="door-parent-ib"><b>IB</b><span>The IB Diploma, usually ages 16 to 18</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://alevelmathrevision.com/alevel-frontend/parents-alevel" style="--c:#7a2a8c;--i:#fff" data-testid="door-parent-alevel"><b>A Level</b><span>A Levels, usually ages 16 to 18</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://igcsemathrevision.com/igcse-frontend/parents-guide" style="--c:#0b7355;--i:#fff" data-testid="door-parent-igcse"><b>IGCSE</b><span>IGCSE, usually ages 14 to 16</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://cbsemathrevision.com/cbse-frontend/parents-guide" style="--c:#ffc83d;--i:#062559" data-testid="door-parent-cbse"><b>CBSE</b><span>An Indian CBSE school, Class 9 to 12</span><em aria-hidden="true">→</em></a></li>
+          <li><a href="https://apmathrevision.com/" style="--c:#0b2a66;--i:#fff" data-testid="door-parent-ap"><b>AP</b><span>AP courses, in a US-style high school</span><em aria-hidden="true">→</em></a></li>
+        </ul>
+        <p class="after">Younger child at an IB primary school? <a href="https://ibmathrevision.com/pyp/parents/">Maths for ages 3 to 12</a></p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="sites" aria-labelledby="sites-h">
+<section class="section how" aria-labelledby="how-h" data-testid="how-we-teach">
+  <div class="wrap doors-wrap">
+    <h2 class="section-h" id="how-h">How we teach</h2>
+    <ol>
+      <li><strong>See why it works.</strong> A picture or a reason first, then the steps.</li>
+      <li><strong>Mix it up.</strong> The exam won&rsquo;t tell you which method to use, so our mixed sets don&rsquo;t either.</li>
+      <li><strong>Come back in a week.</strong> If you can still do it then, it&rsquo;s starting to stick.</li>
+    </ol>
+    <p>Built on research into how students learn maths: <a href="https://ies.ed.gov/ncee/wwc/Study/88770" rel="noopener">mixed practice</a>, <a href="https://eric.ed.gov/?id=EJ1478558" rel="noopener">spreading practice out</a>, <a href="https://link.springer.com/content/pdf/10.1007/s10648-023-09745-1.pdf" rel="noopener">worked examples</a>.</p>
+  </div>
+</section>
+
+<section class="section pr" id="print" aria-labelledby="pr-h" data-testid="print-section">
   <div class="wrap">
-    <span class="eyebrow">Choose your curriculum</span>
-    <h2 class="section-h" id="sites-h">Five sites, each built for one exam</h2>
-    <p class="section-lede">Every site has free questions, notes and formula sheets you can use without signing up. A free account saves your progress and opens the rest.</p>
-
-    <div class="sites">
-      <article class="site" data-testid="door-ib">
-        <div class="site-head"><img src="/img/logo-ib.png" alt="IB Math Revision logo" width="56" height="56"><div><h3>IB Math Revision</h3><p class="domain">ibmathrevision.com</p></div></div>
-        <p class="courses">IB Diploma: AA and AI, SL and HL. Plus MYP 4-5.</p>
-        <ul>
-          <li>4,300+ exam-style questions with full mark schemes</li>
-          <li>20 free practice exams (PDF) and formula booklets</li>
-          <li>MYP 4-5 maths, standard and extended</li>
-        </ul>
-        <p class="free">Free until 31 May 2027, except AI marking.</p>
-        <div class="actions"><a class="go" href="https://ibmathrevision.com/">IB Maths revision</a><a class="more" href="https://ibmathrevision.com/myp">IB MYP 4-5 maths</a><a class="more" href="https://ibmathrevision.com/subscribe">IB plans</a></div>
-      </article>
-
-      <article class="site" data-testid="door-alevel">
-        <div class="site-head"><img src="/img/logo-alevel.png" alt="A Level Math Revision logo" width="56" height="56"><div><h3>A Level Math Revision</h3><p class="domain">alevelmathrevision.com</p></div></div>
-        <p class="courses">UK A Level (AQA, Edexcel and OCR content) and Edexcel International A Level.</p>
-        <ul>
-          <li>128 skills across Pure, Statistics and Mechanics</li>
-          <li>2,050+ IAL questions with M1 A1 mark schemes</li>
-          <li>19 free practice exams (PDF)</li>
-        </ul>
-        <p class="free">Free until 30 June 2027, except AI marking.</p>
-        <div class="actions"><a class="go" href="https://alevelmathrevision.com/">A Level Maths revision</a><a class="more" href="https://alevelmathrevision.com/alevel-frontend/subscribe-alevel">A Level plans</a></div>
-      </article>
-
-      <article class="site" data-testid="door-igcse">
-        <div class="site-head"><img src="/img/logo-igcse.png" alt="IGCSE Math Revision logo" width="56" height="56"><div><h3>IGCSE Math Revision</h3><p class="domain">igcsemathrevision.com</p></div></div>
-        <p class="courses">Edexcel International GCSE 4MA1 and Cambridge IGCSE 0580.</p>
-        <ul>
-          <li>All 9 units, Higher and Foundation, with full mark schemes</li>
-          <li>11 free practice exams (PDF)</li>
-          <li>Additional Maths: Cambridge 0606 and Edexcel 4PM1</li>
-        </ul>
-        <p class="free">Free until 30 June 2027, except AI marking.</p>
-        <div class="actions"><a class="go" href="https://igcsemathrevision.com/">IGCSE Maths revision</a><a class="more" href="https://igcsemathrevision.com/igcse-frontend/pricing">IGCSE plans</a></div>
-      </article>
-
-      <article class="site" data-testid="door-cbse">
-        <div class="site-head"><img src="/img/logo-cbse.png" alt="CBSE Math Revision logo" width="56" height="56"><div><h3>CBSE Math Revision</h3><p class="domain">cbsemathrevision.com</p></div></div>
-        <p class="courses">CBSE Class 9, 10, 11 and 12, every chapter.</p>
-        <ul>
-          <li>4,100+ original questions, step-marked the way the board marks</li>
-          <li>A Route to 95 for each class, no calculator needed</li>
-          <li>Sample papers, formula sheets and a parent dashboard</li>
-        </ul>
-        <p class="free">Free for every CBSE student until 9 March 2027.</p>
-        <div class="actions"><a class="go" href="https://cbsemathrevision.com/">CBSE Maths revision</a><a class="more" href="https://cbsemathrevision.com/pricing">CBSE plans</a></div>
-      </article>
-
-      <article class="site" data-testid="door-ap">
-        <div class="site-head"><img src="/img/logo-ap.png" alt="AP Math Revision logo" width="56" height="56"><div><h3>AP Math Revision</h3><p class="domain">apmathrevision.com</p></div></div>
-        <p class="courses">AP Precalculus, AP Calculus AB and BC, AP Statistics.</p>
-        <ul>
-          <li>Original questions with worked answers, units numbered like the course framework</li>
-          <li>Full practice exams for every course, with scoring guides</li>
-          <li>Free-response answers scored point by point</li>
-        </ul>
-        <p class="free">Free until May 21, 2027, except AI scoring.</p>
-        <div class="actions"><a class="go" href="https://apmathrevision.com/">AP Math revision</a><a class="more" href="https://apmathrevision.com/pricing">AP plans</a></div>
-      </article>
-    </div>
-
-    <p class="free-line" data-testid="free-line"><strong>Free until your 2027 exams</strong>, no card: IB 31 May, A Level and IGCSE 30 June, AP May 21, CBSE 9 March 2027. AI marking extra.</p>
-
-    <a href="/gcse" class="soon" data-testid="gcse-soon">
-      <img src="/img/math-revision-shield-96.png" alt="Math Revision logo" width="40" height="40">
-      <span><strong>GCSE Maths revision</strong>AQA, Edexcel and OCR, Foundation and Higher. Being built now.</span>
-      <span class="pill">Coming soon</span>
-    </a>
+    <h2 class="section-h" id="pr-h">Print something good</h2>
+    <p>Posters for the wall, packs for the folder. Posters need no account. Each downloads page shows which packs are open to everyone and which need a free account or a plan.</p>
+    <ul>
+      <li data-testid="print-ib"><a class="pr-pic" href="https://ibmathrevision.com/maths-posters/"><img src="/img/print/ib.webp" width="420" height="594" alt="Poster: a log cabin under a night sky, the answer to where logarithms go on holiday" loading="lazy" decoding="async"></a><h3>IB</h3><p><a href="https://ibmathrevision.com/free-downloads">Free downloads</a> <a href="https://ibmathrevision.com/maths-posters/">Posters</a> <a href="https://ibmathrevision.com/maths-jokes/">Jokes</a></p></li>
+      <li data-testid="print-alevel"><a class="pr-pic" href="https://alevelmathrevision.com/alevel-frontend/maths-posters/"><img src="/img/print/alevel.webp" width="420" height="594" alt="Poster: a racecourse where the horse is a single dot, because it is modelled as a particle" loading="lazy" decoding="async"></a><h3>A Level</h3><p><a href="https://alevelmathrevision.com/alevel-frontend/free-downloads">Free downloads</a> <a href="https://alevelmathrevision.com/alevel-frontend/maths-posters/">Posters</a> <a href="https://alevelmathrevision.com/alevel-frontend/maths-jokes/">Jokes</a></p></li>
+      <li data-testid="print-igcse"><a class="pr-pic" href="https://igcsemathrevision.com/free-downloads"><img src="/img/print/igcse.webp" width="420" height="594" alt="Front page of a printed pack of Cambridge 0580 number questions" loading="lazy" decoding="async"></a><h3>IGCSE</h3><p><a href="https://igcsemathrevision.com/free-downloads">Free downloads</a> <a href="https://igcsemathrevision.com/free-practice-exams">Practice exams</a></p></li>
+      <li data-testid="print-cbse"><a class="pr-pic" href="https://cbsemathrevision.com/cbse-frontend/maths-posters"><img src="/img/print/cbse.webp" width="420" height="594" alt="Poster: a cricket joke about the mean" loading="lazy" decoding="async"></a><h3>CBSE</h3><p><a href="https://cbsemathrevision.com/free-downloads">Free downloads</a> <a href="https://cbsemathrevision.com/cbse-frontend/maths-posters">Posters</a> <a href="https://cbsemathrevision.com/cbse-frontend/maths-jokes">Jokes</a></p></li>
+      <li data-testid="print-ap"><a class="pr-pic" href="https://apmathrevision.com/math-posters"><img src="/img/print/ap.webp" width="420" height="543" alt="Poster: which statistics test do I use, in three questions" loading="lazy" decoding="async"></a><h3>AP</h3><p><a href="https://apmathrevision.com/free-downloads">Free downloads</a> <a href="https://apmathrevision.com/math-posters">Posters and jokes</a></p></li>
+    </ul>
   </div>
 </section>
 
@@ -436,7 +406,7 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
 <!-- qteaser:alevel -->
 <article class="tz" data-testid="qteaser-alevel">
   <p class="tz-meta">A Level · IAL M1 · Statics of a Particle</p>
-  <p class="tz-q">A particle rests in limiting equilibrium on a rough plane inclined at an angle θ to the horizontal. No other forces act on the particle. Show that the coefficient of friction μ = tan θ.</p>
+  <p class="tz-q">A particle rests in limiting equilibrium on a rough plane inclined at an angle θ to the horizontal. Only its weight and the contact force from the plane act on it. Show that the coefficient of friction μ = tan θ.</p>
   <details class="tz-a"><summary>Show answer</summary><p><strong>Answer:</strong> μ = (sin θ)/(cos θ) = tan θ</p><p class="tz-m">Resolving parallel (F = mg sin θ) and perpendicular (R = mg cos θ) and using F = μ R.</p></details>
   <a class="tz-more" href="https://alevelmathrevision.com/alevel-frontend/units/m1/statics-particle-questions?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-alevel">More A Level questions like this <span aria-hidden="true">→</span></a>
 </article>
@@ -465,49 +435,6 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
   <a class="tz-more" href="https://apmathrevision.com/question-bank/calculus-ab/separation-of-variables-and-exponential-models?utm_source=hub&amp;utm_medium=teaser" data-testid="qteaser-link-ap">More AP questions like this <span aria-hidden="true">→</span></a>
 </article>
 <!-- /qteaser:ap -->
-    </div>
-  </div>
-</section>
-
-<section class="section teachers" id="teachers" aria-labelledby="teachers-h">
-  <div class="wrap t-grid">
-    <div>
-      <span class="eyebrow">For teachers and schools</span>
-      <h2 class="section-h" id="teachers-h">Run your maths classes from one dashboard</h2>
-      <p class="section-lede">On the IB, A Level, IGCSE and CBSE sites the teacher tools are free: make a class of up to 30, students join with a code, and you set and see the work. No LMS set-up needed. AP teachers get ready-made lessons, worksheets and review games, free.</p>
-      <ul class="t-features">
-        <li><strong>Plan the week</strong><span>A week planner and lesson calendar for all your classes: plan lessons ahead, add links and files, confirm what you taught.</span></li>
-        <li><strong>Homework, marked</strong><span>Set work from the question bank or your own PDF. With a school licence, AI marks against the mark scheme and you have the final say.</span></li>
-        <li><strong>See who needs help</strong><span>A markbook and each student's weak topics, from their own answers.</span></li>
-        <li><strong>Live quiz for your class</strong><span>Project a live maths quiz on the board. Free, no student sign-up.</span></li>
-      </ul>
-    </div>
-    <aside class="t-licence" aria-labelledby="licence-h">
-      <h3 id="licence-h">Free school licences until July 2027</h3>
-      <p>Up to 100 students, through the 2027 exams. No card, no invoice, and nothing renews by itself.</p>
-      <ul class="t-links">
-        <li><a href="https://ibmathrevision.com/subscribe-schools">IB Maths <small>AA and AI, SL and HL</small></a></li>
-        <li><a href="https://alevelmathrevision.com/alevel-frontend/subscribe-schools-alevel">A Level Maths <small>Year 12, Year 13 and IAL</small></a></li>
-        <li><a href="https://igcsemathrevision.com/igcse-frontend/pricing?request=free-licence#pilot">IGCSE Maths <small>4MA1 and 0580</small></a></li>
-        <li><a href="https://cbsemathrevision.com/schools">CBSE Maths <small>Class 9 to 12</small></a></li>
-        <li><a href="https://apmathrevision.com/lesson-library">AP Math <small>Teacher tools and lessons, free</small></a></li>
-      </ul>
-      <p class="t-note">Paid school and teacher licences are on each site's schools page.</p>
-    </aside>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="shots-h" data-testid="teasers-section">
-  <div class="wrap">
-    <span class="eyebrow">See them working</span>
-    <h2 class="section-h" id="shots-h">The live sites today</h2>
-    <p class="section-lede">Screenshots of each home page, refreshed every week.</p>
-    <div class="shots">
-      <a class="shot" href="https://ibmathrevision.com/" data-testid="teaser-ib"><img src="/img/teaser-ib.jpg" alt="ibmathrevision.com home page" width="1400" height="900" loading="lazy" decoding="async"><span>ibmathrevision.com</span></a>
-      <a class="shot" href="https://alevelmathrevision.com/" data-testid="teaser-alevel"><img src="/img/teaser-alevel.jpg" alt="alevelmathrevision.com home page" width="1400" height="900" loading="lazy" decoding="async"><span>alevelmathrevision.com</span></a>
-      <a class="shot" href="https://igcsemathrevision.com/" data-testid="teaser-igcse"><img src="/img/teaser-igcse.jpg" alt="igcsemathrevision.com home page" width="1400" height="900" loading="lazy" decoding="async"><span>igcsemathrevision.com</span></a>
-      <a class="shot" href="https://cbsemathrevision.com/" data-testid="teaser-cbse"><img src="/img/teaser-cbse.jpg" alt="cbsemathrevision.com home page" width="1400" height="900" loading="lazy" decoding="async"><span>cbsemathrevision.com</span></a>
-      <a class="shot" href="https://apmathrevision.com/" data-testid="teaser-ap"><img src="/img/teaser-ap.jpg" alt="apmathrevision.com home page" width="1400" height="900" loading="lazy" decoding="async"><span>apmathrevision.com</span></a>
     </div>
   </div>
 </section>
@@ -565,9 +492,9 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
     <img src="/img/pete-bromfield-square.jpg" alt="Pete Bromfield" width="400" height="400" loading="lazy" decoding="async" data-testid="founder-photo">
     <div>
       <span class="eyebrow">Who writes the questions</span>
-      <h2 id="founder-h">Pete Bromfield</h2>
-      <p class="role">Acting Head of Senior School and former Head of Maths with IB examining experience.</p>
-      <p>Former Head of Sixth Form at two schools and former IB Diploma Programme Coordinator; now Acting Head of Senior School at an IB Continuum school in Europe. Pete writes or reviews every question, mark scheme and worked answer on the Math Revision sites, so students get targeted, exam-style practice with feedback that shows where the marks go.</p>
+      <h2 id="founder-h">All five are made by Pete Bromfield</h2>
+      <p class="role">Acting Head of Secondary, former IB Coordinator and former Head of Maths, with IB examining experience.</p>
+      <p>He works at an IB Continuum school in Europe, and was Head of Sixth Form at two schools before that. Pete writes or reviews every question, mark scheme and worked answer on the Math Revision sites, so students get targeted, exam-style practice with feedback that shows where the marks go.</p>
       <p class="callout" data-testid="cbse-experience"><strong>CBSE experience:</strong> Pete has served on a Council of International Schools (CIS) accreditation evaluation team at a CBSE school, reviewing how teaching and assessment work in practice.</p>
       <p>Pete&rsquo;s examining is his personal experience. Math Revision is independent: not affiliated with, endorsed by or connected to any exam board.</p>
       <p class="profiles"><a href="https://ibmathrevision.com/author-pete-bromfield">About Pete</a><a href="https://www.linkedin.com/in/pete-bromfield-1b5b76367" rel="me noopener">LinkedIn</a><a href="https://www.tes.com/member/peterbromf" rel="me noopener">Tes</a></p>
@@ -588,10 +515,11 @@ h1, h2, h3 { font-family: var(--font-head); color: var(--heading); letter-spacin
       <li><a href="mailto:hello@mathrevision.co.uk">hello@mathrevision.co.uk</a></li>
       <li><a href="https://wa.me/447824896623">WhatsApp</a></li>
     </ul>
-    <p>&copy; 2026 Math Revision. This page sets no cookies. Each site has its own terms, privacy and refund pages in its footer.</p>
+    <p>&copy; 2027 Math Revision. This page sets no cookies. Each site has its own terms, privacy and refund pages in its footer.</p>
     <p>Peter Bromfield, trading as IB Math Revision, Prime Apartments, 483 Green Lanes, London N13 4FG, United Kingdom</p>
     <p class="legal">Independent revision sites. Not affiliated with, endorsed by or authorised by the International Baccalaureate Organization, Pearson Edexcel, Cambridge Assessment International Education, AQA, OCR, CBSE, NCERT or College Board. This work has been developed independently from and is not endorsed by the International Baccalaureate Organization. International Baccalaureate, Baccalauréat International, Bachillerato Internacional and IB are registered trademarks owned by the International Baccalaureate Organization. AP is a registered trademark of College Board, which is not affiliated with, and does not endorse, these sites. Other trademarks belong to their respective owners.</p>
   </div>
 </footer>
+<script>/* A link to #teachers or #parents opens that door. */(function(){var h=location.hash,i=h==="#teachers"?"who-teacher":h==="#parents"?"who-parent":"";if(i)document.getElementById(i).checked=true})()</script>
 </body>
 </html>

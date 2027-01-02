@@ -11,17 +11,14 @@ A tiny static landing site (no JavaScript) that acts as a **5-door hub** to the 
 | **AP Math Revision** | [apmathrevision.com](https://apmathrevision.com) | Live since 8 Nov 2026 — links out |
 | **GCSE Maths** | gcsemathrevision.com → 301 to `https://mathrevision.co.uk/gcse` | Coming soon — holding page `gcse.html` (noindex, not in sitemap) |
 
-Page order: hero with the "free until your 2027 exams" dates, the five site
-cards (what each covers, its free-until date, links to the site and its plans),
-GCSE "coming soon", **Try a question from each site** (one free question per
-site with a no-JavaScript "Show answer" reveal and a link to that topic's
-questions page; picked each week by `scripts/refresh-question-teasers.mjs`, see
-below), **For teachers and schools** (free teacher tools, the week
-planner, free school licences until July 2027 per site), live screenshots
-(`img/teaser-*.jpg`, refreshed weekly by `refresh-teasers.yml`), then
-**Revision by qualification** links straight into each site's
-course hubs and topic pages (the hub's job for search: one crawlable page that
-points at every site's key pages). SEO files: `robots.txt` (explicit Allow for AI crawlers), `llms.txt` (summary
+Page order: three doors (student, teacher, parent; radio buttons and CSS, no
+JavaScript), each with the five courses; **How we teach**; **Print something
+good** (one poster or pack from each site, `img/print/*.webp`, linking to its
+Free downloads, posters and jokes pages); **Try a question from each site** (one
+free question per site with a "Show answer" reveal; picked each week by
+`scripts/refresh-question-teasers.mjs`, see below); **Revision by
+qualification**, links straight into each site's course hubs and topic pages
+(the hub's job for search: one crawlable page that points at every site's key pages). SEO files: `robots.txt` (explicit Allow for AI crawlers), `llms.txt` (summary
 of the family for AI assistants), `sitemap.xml` (every indexable page; `<lastmod>` = the date the page's file last changed in git), `indexnow-key.txt` (IndexNow key, read at run time by the main repo's IndexNow submit; do not rename or move it), `404.html`, `img/og-image.jpg`
 (1200×630), and an Organization + Person + WebSite JSON-LD `@graph` in
 `index.html` using the same `@id`s as the sites
@@ -40,7 +37,7 @@ the cards, the teachers section and `llms.txt`.
 the real site), add `/gcse` to `sitemap.xml`, turn the home-page "Coming soon"
 card into a fifth door, and repoint gcsemathrevision.com.
 
-Underneath the doors is a founder block for **Pete Bromfield** (Acting Head of Senior School and former Head of Maths with IB examining experience; independent, not affiliated with any exam board) with a callout describing CBSE experience gained on a CIS accreditation evaluation team at a CBSE school.
+Underneath the doors is a founder block for **Pete Bromfield** (Acting Head of Secondary, former IB Coordinator and former Head of Maths, with IB examining experience; independent, not affiliated with any exam board) with a callout describing CBSE experience gained on a CIS accreditation evaluation team at a CBSE school.
 
 ---
 
